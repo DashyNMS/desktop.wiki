@@ -1,14 +1,46 @@
 # DashyNMS user guide
 
-DashyNMS is a desktop app for LibreNMS. It tells you when an alert fires, and lets you look into your devices, alerts, logs and maps without opening a browser.
+![DashyNMS](https://dashynms.pckp.net/assets/img/favicon.svg)
 
-These guides cover DashyNMS 2.0, which runs on Windows, macOS and Linux. Until 2.0 is released, you can try it from the [preview releases](https://github.com/DashyNMS/desktop/releases).
+**Your LibreNMS network, right on your desktop.**
 
-- [Getting started](Getting-started), with what you need and how to sign in the first time.
+Find an alert, check a device, follow its traffic and keep the information you need on your dashboard. This guide walks you through the jobs you do in DashyNMS.
+
+[Website](https://dashynms.pckp.net/desktop/) · [Downloads](https://github.com/DashyNMS/desktop/releases) · [Report a problem](https://github.com/DashyNMS/desktop/issues)
+
+![DashyNMS dashboard with alerts, device status, pinned sensors and traffic](https://raw.githubusercontent.com/DashyNMS/desktop/master/docs/screenshots/dashboard.png)
+
+These pages cover DashyNMS 2.0 for Windows, macOS and Linux. While 2.0 is in preview, download a preview release to follow along. Some controls depend on your LibreNMS permissions and the data your server collects.
+
+## Start here
+
+- [Getting started](Getting-started): requirements, first sign-in and a tour of the app.
 - [Install on Windows](Install-on-Windows)
 - [Install on macOS](Install-on-macOS)
 - [Install on Linux](Install-on-Linux)
-- [Where DashyNMS keeps your data](Where-DashyNMS-keeps-your-data), which lists the folders on each system and explains how to start again from scratch.
-- [Differences between Windows, macOS and Linux](Differences-between-Windows-macOS-and-Linux)
 
-Something not working, or not covered here? [Open an issue](https://github.com/DashyNMS/desktop/issues) and tell us which system you're using.
+Try **Try the demo** on the sign-in window if you want to explore before connecting your server.
+
+## Everyday tasks
+
+- [Build your dashboard](Build-your-dashboard): add widgets, pin sensors and focus log cards on a site.
+- [Investigate and acknowledge alerts](Investigate-and-acknowledge-alerts): find what fired, record a note and export a handover list.
+- [Choose which alerts notify you](Choose-which-alerts-notify-you): reduce noise and set quiet hours.
+- [Investigate a device](Investigate-a-device): check ports, compare graphs and follow neighbours.
+- [Schedule maintenance and rediscover devices](Schedule-maintenance-and-rediscover-devices): plan work on one device or a selection.
+- [Search and export logs](Search-and-export-logs): trace events and save the entries you have loaded.
+- [Use maps and health readings](Use-maps-and-health-readings): find related devices and check sensor limits.
+
+## Set up your tools
+
+- [Manage alert rules](Manage-alert-rules): review conditions and targets before changing shared alerting.
+- [Connect Graylog and Unimus](Connect-Graylog-and-Unimus): add messages and configuration backups to device investigations.
+- [Change your connection and desktop settings](Change-your-connection-and-desktop-settings): set a backup address, appearance and start-up behaviour.
+
+## Help and reference
+
+- [Troubleshooting](Troubleshooting): connection failures, missing data, notifications and useful bug reports.
+- [Where DashyNMS keeps your data](Where-DashyNMS-keeps-your-data): saved settings, credentials and how to start again.
+- [Differences between Windows, macOS and Linux](Differences-between-Windows-macOS-and-Linux): tray behaviour, updates and password storage.
+
+If a task is missing from this guide, [open an issue](https://github.com/DashyNMS/desktop/issues) with what you were trying to do. For a security problem, use the [security reporting instructions](https://github.com/DashyNMS/desktop/blob/master/SECURITY.md).

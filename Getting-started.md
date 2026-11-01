@@ -54,3 +54,12 @@ On Windows and macOS, closing the window leaves DashyNMS running in the notifica
 If you use DashyNMS Mobile, open **Settings → Server**, choose **Show** under **Sign in DashyNMS Mobile**, and scan the code with your phone's camera. Your phone asks before it signs in.
 
 The phone uses the same API token as this computer. If you'd like to be able to cancel them separately, create a second token for the phone instead.
+
+## Try your first everyday tasks
+
+1. [Investigate an alert](Investigate-and-acknowledge-alerts) and leave an acknowledgement note.
+2. [Pin a device](Investigate-a-device#find-and-pin-a-device) you check often.
+3. [Build your dashboard](Build-your-dashboard) with its graphs or sensors.
+4. [Choose your notifications](Choose-which-alerts-notify-you) before leaving the app running.
+
+If something does not work, start with [Troubleshooting](Troubleshooting).
