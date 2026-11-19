@@ -29,6 +29,7 @@ Try **Try the demo** on the sign-in window if you want to explore before connect
 - [Investigate a device](Investigate-a-device): check ports, compare graphs and follow neighbours.
 - [Schedule maintenance and rediscover devices](Schedule-maintenance-and-rediscover-devices): plan work on one device or a selection.
 - [Search and export logs](Search-and-export-logs): trace events and save the entries you have loaded.
+- [Find anything with Network Search](Find-anything-with-Network-Search): see which switch port, VLAN and router an address or MAC address is on.
 - [Use maps and health readings](Use-maps-and-health-readings): find related devices and check sensor limits.
 
 ## Set up your tools

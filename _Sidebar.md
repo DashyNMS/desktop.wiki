@@ -16,6 +16,7 @@
 - [Investigate a device](Investigate-a-device)
 - [Schedule maintenance and rediscover devices](Schedule-maintenance-and-rediscover-devices)
 - [Search and export logs](Search-and-export-logs)
+- [Find anything with Network Search](Find-anything-with-Network-Search)
 - [Use maps and health readings](Use-maps-and-health-readings)
 
 **Set up your tools**
