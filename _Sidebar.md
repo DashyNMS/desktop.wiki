@@ -18,6 +18,7 @@
 - [Search and export logs](Search-and-export-logs)
 - [Find anything with Network Search](Find-anything-with-Network-Search)
 - [Use maps and health readings](Use-maps-and-health-readings)
+- [Ask about your network with Intelligence](Ask-about-your-network-with-Intelligence)
 
 **Set up your tools**
 
