@@ -1,6 +1,6 @@
 Use Network Search when you have an address, a MAC address or a name and need to know where it is on the network: which switch port it plugs into, which VLAN it's on, and which router knows it.
 
-![Network Search showing where an address is connected](https://raw.githubusercontent.com/DashyNMS/desktop/master/docs/screenshots/network-search.png)
+![Network Search showing where an address is connected](https://raw.githubusercontent.com/DashyNMS/desktop/main/docs/screenshots/network-search.png)
 
 ## Search
 

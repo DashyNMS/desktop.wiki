@@ -8,9 +8,9 @@ Find an alert, check a device, follow its traffic and keep the information you n
 
 [Website](https://dashynms.pckp.net/desktop/) · [Downloads](https://github.com/DashyNMS/desktop/releases) · [Report a problem](https://github.com/DashyNMS/desktop/issues)
 
-![DashyNMS dashboard with alerts, device status, pinned sensors and traffic](https://raw.githubusercontent.com/DashyNMS/desktop/master/docs/screenshots/dashboard.png)
+![DashyNMS dashboard with alerts, device status, pinned sensors and traffic](https://raw.githubusercontent.com/DashyNMS/desktop/main/docs/screenshots/dashboard.png)
 
-These pages cover DashyNMS 2.0 for Windows, macOS and Linux. While 2.0 is in preview, download a preview release to follow along. Some controls depend on your LibreNMS permissions and the data your server collects.
+These pages cover DashyNMS 2.0 for Windows, macOS and Linux. Until 2.0 is released, download a nightly build to follow along. Some controls depend on your LibreNMS permissions and the data your server collects.
 
 ## Start here
 
@@ -45,4 +45,4 @@ Try **Try the demo** on the sign-in window if you want to explore before connect
 - [Where DashyNMS keeps your data](Where-DashyNMS-keeps-your-data): saved settings, credentials and how to start again.
 - [Differences between Windows, macOS and Linux](Differences-between-Windows-macOS-and-Linux): tray behaviour, updates and password storage.
 
-If a task is missing from this guide, [open an issue](https://github.com/DashyNMS/desktop/issues) with what you were trying to do. For a security problem, use the [security reporting instructions](https://github.com/DashyNMS/desktop/blob/master/SECURITY.md).
+If a task is missing from this guide, [open an issue](https://github.com/DashyNMS/desktop/issues) with what you were trying to do. For a security problem, use the [security reporting instructions](https://github.com/DashyNMS/desktop/blob/main/SECURITY.md).

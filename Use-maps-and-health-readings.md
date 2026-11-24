@@ -7,7 +7,7 @@ Maps help you follow connections and locations. Health helps you compare sensor 
 3. Follow its links to identify neighbouring devices worth checking.
 4. Open those devices and compare their ports and alerts.
 
-![Network map showing devices and their links](https://raw.githubusercontent.com/DashyNMS/desktop/master/docs/screenshots/network-map.png)
+![Network map showing devices and their links](https://raw.githubusercontent.com/DashyNMS/desktop/main/docs/screenshots/network-map.png)
 
 The map depends on the neighbours LibreNMS has discovered. An absent link does not prove that two devices are disconnected. Check their neighbour data and discovery status.
 
@@ -26,7 +26,7 @@ Use **Settings → Window and start-up → Default map** to choose which map ope
 3. Search or filter to the relevant devices.
 4. Open a device to compare a concerning reading with its history.
 
-![Health readings across devices](https://raw.githubusercontent.com/DashyNMS/desktop/master/docs/screenshots/health.png)
+![Health readings across devices](https://raw.githubusercontent.com/DashyNMS/desktop/main/docs/screenshots/health.png)
 
 ## Understand warning and critical colours
 

@@ -1,6 +1,6 @@
 Make the dashboard the first place you check during a shift. Start with open alerts and device status, then add the graphs and sensors you use most.
 
-![Dashboard with monitoring widgets](https://raw.githubusercontent.com/DashyNMS/desktop/master/docs/screenshots/dashboard.png)
+![Dashboard with monitoring widgets](https://raw.githubusercontent.com/DashyNMS/desktop/main/docs/screenshots/dashboard.png)
 
 ## Add and arrange widgets
 

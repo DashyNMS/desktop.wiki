@@ -1,6 +1,6 @@
 Start with its status, then compare the measurements and events around the time of the problem.
 
-![A device overview with status, resources and traffic](https://raw.githubusercontent.com/DashyNMS/desktop/master/docs/screenshots/device-overview.png)
+![A device overview with status, resources and traffic](https://raw.githubusercontent.com/DashyNMS/desktop/main/docs/screenshots/device-overview.png)
 
 ## Find and pin a device
 
@@ -19,7 +19,7 @@ Pinned devices appear at the top of the list and can appear in a [dashboard widg
 4. Open the relevant graphs and choose a time range covering the incident.
 5. Compare the graph with the device's Event log and Alert history.
 
-![Device ports and traffic](https://raw.githubusercontent.com/DashyNMS/desktop/master/docs/screenshots/device-ports.png)
+![Device ports and traffic](https://raw.githubusercontent.com/DashyNMS/desktop/main/docs/screenshots/device-ports.png)
 
 ### See ports as a table or cards
 
@@ -44,7 +44,7 @@ A graph shows the history collected by LibreNMS. An empty graph can mean the dev
 2. Set a time range that includes both normal operation and the problem.
 3. Compare readings across the sensors, rather than judging one current value alone.
 
-![Temperature history for several sensors](https://raw.githubusercontent.com/DashyNMS/desktop/master/docs/screenshots/device-graphs-temperature.png)
+![Temperature history for several sensors](https://raw.githubusercontent.com/DashyNMS/desktop/main/docs/screenshots/device-graphs-temperature.png)
 
 Use [Health](Use-maps-and-health-readings#check-readings-across-the-network) when you need to compare sensors on several devices.
 

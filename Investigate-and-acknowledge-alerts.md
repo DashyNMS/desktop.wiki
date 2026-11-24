@@ -1,6 +1,6 @@
 Use Alerts to work out what needs attention and leave a note for the next person. Acknowledging an alert records that you are handling it. It does not repair the device or change the rule's condition.
 
-![Alerts with severity, device, state and age](https://raw.githubusercontent.com/DashyNMS/desktop/master/docs/screenshots/alerts.png)
+![Alerts with severity, device, state and age](https://raw.githubusercontent.com/DashyNMS/desktop/main/docs/screenshots/alerts.png)
 
 ## Find the alert you need
 

@@ -1,6 +1,6 @@
 Use logs to compare what happened before and after a fault. Start with a device if you know where the problem is, or with Logs for a network-wide search.
 
-![Network event log with filters](https://raw.githubusercontent.com/DashyNMS/desktop/master/docs/screenshots/logs.png)
+![Network event log with filters](https://raw.githubusercontent.com/DashyNMS/desktop/main/docs/screenshots/logs.png)
 
 ## Find events around an incident
 

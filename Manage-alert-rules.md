@@ -1,6 +1,6 @@
 Alert rules belong to LibreNMS and affect everyone using the server. Use local [notification settings](Choose-which-alerts-notify-you) if you only want fewer popups on this computer.
 
-![Alert rules with conditions, targets and templates](https://raw.githubusercontent.com/DashyNMS/desktop/master/docs/screenshots/alert-rules.png)
+![Alert rules with conditions, targets and templates](https://raw.githubusercontent.com/DashyNMS/desktop/main/docs/screenshots/alert-rules.png)
 
 ## Review an existing rule
 

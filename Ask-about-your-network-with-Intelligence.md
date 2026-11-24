@@ -101,7 +101,7 @@ DashyNMS keeps saved chats encrypted on this computer. The agents also keep thei
 - With Copilot and Gemini, DashyNMS deletes their record of it once each answer is in, if it can.
 - With Codex, its thread lasts only while Codex is running.
 
-See [Where DashyNMS keeps your data](Where-DashyNMS-keeps-your-data) and the [privacy notice](https://github.com/DashyNMS/desktop/blob/master/PRIVACY.md).
+See [Where DashyNMS keeps your data](Where-DashyNMS-keeps-your-data) and the [privacy notice](https://github.com/DashyNMS/desktop/blob/main/PRIVACY.md).
 
 ## If something isn't working
 
