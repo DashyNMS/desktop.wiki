@@ -31,6 +31,6 @@ If the connection test succeeds but a device has no backup, check that Unimus ha
 
 ## Keep or replace stored credentials
 
-Leave a stored password or token field blank when saving to keep the existing credential. Use **Clear** to remove it. For an internally issued certificate, use the untrusted-certificate option only after checking the certificate shown by the connection test.
+To keep a stored credential, leave its field blank when saving. Use **Clear** to remove it. For an internally issued certificate, use the untrusted-certificate option only after checking the certificate shown by the connection test.
 
 See [where your data is kept](Where-DashyNMS-keeps-your-data) for local credential storage, and [troubleshooting](Troubleshooting) if a connection fails.
